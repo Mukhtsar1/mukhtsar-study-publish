@@ -157,7 +157,14 @@
       "path": "B",
       "media_id": "17875850778644109",
       "at": "2026-11-29T23:50:53.713602"
+    },
+    {
+      "topic": "emgs-study-malaysia-education-fair",
+      "run_id": "2026-10-25-emgs-study-malaysia-education-fair",
+      "path": "A",
+      "media_id": "17917127136582278",
+      "at": "2026-12-02T07:42:54.978707"
     }
   ],
-  "rotation_index": 19
+  "rotation_index": 20
 }
