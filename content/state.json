@@ -164,7 +164,14 @@
       "path": "A",
       "media_id": "17917127136582278",
       "at": "2026-12-02T07:42:54.978707"
+    },
+    {
+      "topic": "choosing-your-campus",
+      "run_id": "2026-10-25-choosing-your-campus",
+      "path": "A",
+      "media_id": "18002082642048051",
+      "at": "2026-12-04T07:08:30.604809"
     }
   ],
-  "rotation_index": 20
+  "rotation_index": 21
 }
