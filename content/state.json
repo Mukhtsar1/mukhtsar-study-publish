@@ -171,7 +171,14 @@
       "path": "A",
       "media_id": "18002082642048051",
       "at": "2026-12-04T07:08:30.604809"
+    },
+    {
+      "topic": "part-time-work-rules",
+      "run_id": "2026-11-01-part-time-work-rules",
+      "path": "B-img",
+      "media_id": "17968189092228855",
+      "at": "2026-12-06T21:41:26.273009"
     }
   ],
-  "rotation_index": 21
+  "rotation_index": 22
 }
